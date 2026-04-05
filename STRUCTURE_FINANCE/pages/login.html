@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+    <div class="container">
+        <section class="header">
+            <div class="head-left">
+                <img src="/assets/icons/Container.png" alt="">
+                <span class="title-1">Rikkei</span>
+                <span class="title-2">Cinema</span>
+            </div>
+            <div class="link">
+                <a href="">Trang Chủ</a>
+                <a href="">Thông Tin</a>
+                <a href="">Liên Hệ</a>
+                <a href="">
+                    <button class="button">Đăng Nhập</button>
+                </a>
+            </div>
+        </section>
+
+        <section class="main">
+            <div class="tbody">
+                <img class="img" src="/assets/images/Background.png">
+                <div class="box">
+                    <h2 class="h2">Chào mừng quay trở lại</h2>
+                    <div class="form">
+                    <form>
+                        <label for="email">Email</label> <br>
+                        <div class="box-email">
+                            <input id="email" class="email" type="text" name="Email" placeholder="Nhập email của bạn">
+                            <img class="icon" src="/assets/icons/iconEmail.png" alt="">
+                            <span class="error-email">Email không được để trống!</span>
+                            <span class="error-email-2">Email không đúng định dạng!</span>  
+                        </div>
+
+                        <label for="password">Mật khẩu</label><br>
+                        <div class="box-password">
+                            <input id="password" type="text" name="Password" placeholder="Nhập mật khẩu của bạn">
+                            <img class="icon-2" src="/assets/icons/password.png" alt="">
+                            <span class="error-pw1">Mật khẩu tối thiểu 8 ký tự và có ký tự đặc biệt</span>
+                            <span class="error-pw2">Mật khẩu không được để trống</span>
+                        </div>
+
+                        <div class="remember">
+                            <div class="o-check">
+                                <input id="checkbox" class="checkbox" type="checkbox"> 
+                                <span style="padding-top: 5px">Ghi nhớ mật khẩu</span> 
+                            </div>
+                            
+                            <a href="/pages/register.html" class="link-form">Quên mật khẩu?</a>
+                        </div>
+                        <div class="btn-submit">
+                            <button id="btn-submit" type="submit" class="submit">Đăng nhập</button>
+                            <img class="icon-submit" src="/assets/icons/submit1.png">    
+                        </div>       
+                    </form>
+                    <div class="footer-form">
+                        <span class="foot">Bạn chưa có tài khoản?</span>
+                        <span><a href="/pages/register.html" class="register">Đăng ký ngay</a></span>
+                    </div>
+                    
+                </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="toast-container"></div>
+    <script src="/js/login.js"></script>
+</body>
+</html>

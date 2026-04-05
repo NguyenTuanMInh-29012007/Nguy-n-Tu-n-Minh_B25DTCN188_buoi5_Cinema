@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form đăng ký</title>
+    <link rel="stylesheet" href="/css/register.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container">
+        <section class="header">
+            <div class="head-left">
+                <img src="/assets/icons/Container.png" alt="">
+                <span class="title-1">Rikkei</span>
+                <span class="title-2">Cinema</span>
+            </div>
+            <div class="link">
+                <a href="">Trang Chủ</a>
+                <a href="">Thông Tin</a>
+                <a href="">Liên Hệ</a>
+                <a href="">
+                    <a href="/pages/login.html" class="button">Đăng Nhập</a>
+                </a>
+            </div>
+        </section>
+
+        <section class="main">
+            <img class="img" src="/assets/images/Blurred Background Image.png" alt="Background">
+            <div class="box">
+                <h2 class="h2">Tạo tài khoản mới</h2>
+                <p class="p">Đăng  ký để đặt vế xem phim ngay hôm nay</p>
+                <div class="form">
+                    <label for="name">Họ và tên</label><br>
+                    <input id="name" type="text" placeholder="Nguyễn Văn A">
+                    <span class="error-name">Tên không được để trống!</span>
+                    <br>
+                    <label for="email">Email</label><br>
+                    <input id="email" type="text" placeholder="email@gmail.com">
+                    <span class="error-email">Email không được để trống!</span>
+                    <span class="error-email-2">Email không đúng định dạng!</span>
+
+                    <div class="password">
+                        <label for="password">Mật khẩu</label><br>
+                        <input id="password" type="text" placeholder="Nhập mật khẩu...">
+                        <img class="icon-eye" src="/assets/icons/password-2.png">
+                        <span class="error-pw1">Mật khẩu tối thiểu 8 ký tự và có ký tự đặc biệt</span>
+                        <span class="error-pw2">Mật khẩu không được để trống</span>
+                    </div>
+
+                    <div class="password-again">
+                        <label for="password-again">Xác nhận mật khẩu</label><br>
+                        <input id="password-again" type="text" placeholder="Nhập lại mật khẩu...">
+                        <img class="icon-eye" src="/assets/icons/password-2.png">
+                        <span class="error-pw3">Mật khẩu không trùng khớp</span>
+                    </div>
+                    
+                    <div class="agree-submit">
+                        <input id="checkbox" class="checkbox" type="checkbox">
+                        <span class="content-checkbox">Tôi đồng ý với <a href="" class="course">điều khoản sử dụng</a> và chính sách bảo mật của CireEdu.</span>
+                    </div>
+                    <span class="error-checkbox">Hãy tick để đồng ý với điều khoản!</span>
+                    
+                    <div class="btn-submit">
+                        <button id="submit-register" type="submit" class="submit"> Đăng ký
+                            <img class="icon-submit" src="/assets/icons/Icon-2.png"> 
+                        </button>
+                    </div> 
+
+                    <div class="footer-form">
+                        <span class="foot">Đã có tài khoản?</span>
+                        <span><a href="/pages/login.html" class="register">Đăng nhập ngay</a></span>
+                    </div>
+                </div>
+                
+            </div>            
+        </section>
+            <p class="footer">&#169; 2026 RikkeiEdu. Tất cả quyền được bảo mật. </p>
+
+        
+    </div>
+
+    <script src="/js/register.js"></script>
+</body>
+</html>

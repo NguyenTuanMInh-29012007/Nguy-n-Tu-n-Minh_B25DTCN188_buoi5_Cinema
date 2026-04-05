@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý rạp chiếu phim</title>
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+    <div class="container">
+        <section class="header">
+            <div class="head-left">
+                <img src="/assets/icons/Container.png" alt="">
+                <span class="title-1">Rikkei</span>
+                <span class="title-2">Cinema</span>
+            </div>
+            <div class="link">
+                <a href="">Trang Chủ</a>
+                <a href="">Phim</a>
+                <a href="">Rạp chiếu</a>
+                
+            </div>
+            <a href="/pages/login.html">
+                <button class="button">Đăng Nhập/Đăng ký</button>
+            </a>
+        </section>
+        
+        <!-- film noi bat -->
+        <section class="main">
+            <img id="img-poster-page" class="img-page" src="/assets/images/backGround-page.png">
+            <div class="box-title">
+                <div class="sticker">
+                    <span class="ball-list"></span>
+                    <span class="content-sticker">Đang Thịnh Hành</span>
+                </div>
+                <h1 id="h1-title-page" class="h1-title">Dune: Hành Tinh Cát</h1>
+
+                <P id="p-content" class="p-content">Câu chuyện về cuộc hành trình của Paul Atreides, một chàng trai trẻ tài năng và rực rỡ, sinh ra với số phận vĩ đại vượt quá sự hiểu biết của mình</P>
+
+                <div class="button-title">
+                    <button class="book-ticket">
+                        <img class="img-ticket" src="/assets/icons/book-ticketspage.png">
+                        <span class="content-ticket"><a href="./register.html" style="text-decoration: none; color: azure; ">Đặt Vé Ngay</a></span>
+                    </button>
+                    <button class="view-trailer">
+                        <img class="img-trailer" src="/assets/icons/view-trailer.png">
+                        <span class="content-trailer">Xem Trailer</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Danh sach film -->
+        <section class="box-list">
+            <div class="header-list">
+                <h1 class="title-list">Phim Đang Chiếu</h1>
+                <div class="title-rightAll">
+                    <a id="btnSeeAll" href="" class="content-right">Xem tất cả</a>
+                    <img class="img-right" src="/assets/icons/list-page.png">
+                </div>
+            </div>
+            <div class="list-item">
+                <!-- item-1 -->
+                <div class="item">
+                    <img class="img-item" src="/assets/images/item-1.png">
+                    <div class="box-item">
+                        <h3 class="h3-item">Dune</h3>   
+                        <div class="content-item">
+                            <img class="img-clock" src="/assets/icons/oclock.png">
+                            <span class="time-item">155 phút</span>
+                            <img src="/assets/icons/•.png">
+                            <span class="content">Hành động, Viễn tưởng</span>
+                        </div>
+                        <button class="buy-tickets">Mua Vé</button>
+                    </div>                 
+                </div>
+                
+                <!-- item-2 -->
+                 <div class="item">
+                    <img class="img-item" src="/assets/images/item-2.png">
+                    <div class="box-item">
+                        <h3 class="h3-item">The Batman</h3>
+                        <div class="content-item">
+                            <img class="img-clock" src="/assets/icons/oclock.png">
+                            <span class="time-item">176 phút</span>
+                            <img src="/assets/icons/•.png">
+                            <span class="content">Hành động, Tội phạm</span>
+                        </div>
+                        <button class="buy-tickets">Mua Vé</button>
+                    </div>
+                    
+                </div>
+                <!-- item-3 -->
+                 <div class="item">
+                    <img class="img-item" src="/assets/images/item-3.png">
+                    <div class="box-item">
+                        <h3 class="h3-item">Spider-Man: No Way Home</h3>
+                        <div class="content-item">
+                            <img class="img-clock" src="/assets/icons/oclock.png">
+                            <span class="time-item">148 phút</span>
+                            <img src="/assets/icons/•.png">
+                            <span class="content">Hành động, Phiêu lưu</span>
+                        </div>
+                        <button class="buy-tickets">Mua Vé</button>
+                    </div>
+                    
+                </div>
+                <!-- item-4 -->
+                 <div class="item">
+                    <img class="img-item" src="/assets/images/item-4.png">
+                    <div class="box-item">
+                        <h3 class="h3-item">The Matrix Resurrections</h3>
+                        <div class="content-item">
+                            <img class="img-clock" src="/assets/icons/oclock.png">
+                            <span class="time-item">148 phút</span>
+                            <img src="/assets/icons/•.png">
+                            <span class="content">Hành động, Viễn tưởng</span>
+                        </div>
+                        <button class="buy-tickets">Mua Vé</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="container-list">
+            <h1 class="h1-title-prm">Ưu đãi đặc biệt</h1>
+            <p class="p-content-list">Khám phá các chương trình khuyến mại và ưu đãi hấp dẫn dành riêng cho bạn.</p>
+            <div class="box-promotion">
+                <div class="promotion">
+                    <img class="img-prm" src="/assets/icons/icon-tot-nghiep.png">
+                    <h2 class="h2-prm">Giảm 20% cho sinh viên</h2>
+                    <p class="p-prm">Áp dụng cho tất cả các hiệu suất chiếu 2D từ thứ 2 đến thứ 5 hàng tuần khi mang theo thẻ sinh viên.</p>
+                    <a href="" class="a-prm">Xem chi tiết</a>
+                </div>
+                <div class="promotion">
+                    <img class="img-prm" src="/assets/icons/2-prm.png">
+                    <h2 class="h2-prm">Combo Bắp Nước Tiết Kiệm</h2>
+                    <p class="p-prm">Tiết kiệm đến 30% khi mua vé online kèm combo bắp nước Sweet Combo.</p>
+                    <a href="" class="a-prm">Xem chi tiết</a>
+                </div>
+                <div class="promotion">
+                    <img class="img-prm" src="/assets/icons/3-prm.png">
+                    <h2 class="h2-prm">Thẻ Thành Viên VIP</h2>
+                    <p class="p-prm">Tích điểm đổi quà, miễn phí nâng cấp bắp nước và vé mời xem phim định kỳ.</p>
+                    <a href="" class="a-prm">Xem chi tiết</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container-why">
+            <h1 class="h1-title-why">Tại sao chọn RikkeiEdu?</h1>
+            <div class="box-why">
+                <div class="item-why">
+                    <img class="img-w" src="/assets/icons/Icon -w-1.png">
+                    <h2 class="h2-w">Trải nghiệm đỉnh cao</h2>
+                    <p class="p-why">Hệ thống âm thanh Dolby Atmos và màn hình IMAX mang đến trải nghiệm điện ảnh sống động nhất.</p>
+                </div>  
+                <div class="item-why">
+                    <img class="img-w" src="/assets/icons/Icon -w-2.png">
+                    <h2 class="h2-w">Giá vé hợp lý</h2>
+                    <p class="p-why">Cam kết giá vé tốt nhất cho học sinh, sinh viên và thành viên thân thiết với nhiều ưu đãi.</p>
+                </div> 
+                <div class="item-why">
+                    <img class="img-w" src="/assets/icons/Icon -w-3.png">
+                    <h2 class="h2-w">Đặt vé nhanh chóng</h2>
+                    <p class="p-why">Hệ thống đặt vé online tiện lợi, chọn ghế dễ dàng và thanh toán an toàn chỉ trong vài bước.</p>
+                </div>   
+            </div>
+        </section>
+
+        <section class="container-register">
+            <div class="box-register">
+                <div class="register-left">
+                    <h2 class="register-title">Đăng ký thành viên CineEdu</h2>
+                    <p class="register-content">Nhận ưu đãi vé xem phim và bắp nước hàng tuần.</p>
+                </div>
+                <div class="register-form">
+                    <input class="email" type="text" placeholder="Email của bạn">
+                    <button class="btn-register">Đăng ký</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container-footer">
+            <div class="box-footer">
+                <div class="link-list">
+                    <a class="contact-link" href="">Liên hệ</a>
+                    <a class="contact-link" href="">Điều khoản</a>
+                    <a class="contact-link" href="">Tuyển dụng</a>
+                    <a class="contact-link" href="">Về chúng tôi</a>
+                </div>
+                <div class="logo-app">
+                    <a><img src="/assets/icons/Link-fb.png"></a>
+                    <a><img src="/assets/icons/Link-ins.png"></a>
+                </div>
+            </div>
+            <hr class="hr">
+            <p class="p-foot">&#169; 2026 RikkeiEdu. Tất cả quyển đượt bảo mật .</p>
+        </section>
+    </div>
+
+
+    <script src="/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin-nick</title>
+    <link rel="stylesheet" href="/css/admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container">
+        <section class="box-left">
+            <div class="header">
+                <img class="img-head" src="/assets/icons/Container.png">
+                <span class="title-1-left">Rikkei</span>
+                <span class="title-2-left">Cinema</span>
+            </div>
+            <div class="box-body">
+                <div class="body-list">
+                    <button id="btn-manager" class="btn-management-film">
+                        <img class="img-body" src="/assets/icons/Container.png">
+                        <span  class="film-manager">Quản lý phim</span>
+                    </button>
+                    <button id="btn-ticketsManager" class="btn-management-tickets">
+                        <img class="img-ticket" src="/assets/icons/book-ticketspage.png">
+                        <span id="btn-tickets-manager" class="ticket-manager">Quản lý vé</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="course-footer">
+                <div class="box-footer">
+                    <img title="Tài khoản cá nhân" class="img-course" src="/assets/images/Image+Border.png">
+                    <div class="content-foot">
+                        <h2 class="h2-course">Admin Quản lý</h2>
+                        <p class="p-content">NTMinh@rikkei.edu.vn</p>
+                    </div>
+                    <img id="log-out" title="Đăng xuất" class="icon-course" src="/assets/icons/icon-course.png">
+                </div>
+            </div>
+        </section>
+
+        <!-- Quản lý danh sách film -->
+        <section  class="container-right">
+            <div class="box-right">
+                 <!--phần chứa  -->
+                <div class="header-right">
+                    <div class="title-right">
+                        <h2 class="h2-title-right">Quản lý danh sách phim</h2>
+                        <p class="p-title-right">Xem, chỉnh sửa và quản lý tấy cả phim hiện có trên hệ thống.</p>
+                    </div>
+                    <div class="btn-1-list">
+                        <div class="box-search">
+                            <img class="icon-search" src="/assets/icons/icon-search.png">
+                            <input id="btn-search" class="btn-search" type="text" placeholder="Tìm tên phim...">
+                        </div>
+                        <button id="btn-add" class="btn-add">+ Thêm phim mới</button>
+                    </div>
+                </div>
+                
+                <div class="btn-tasbar">
+                    <button id="btn-all" class="link">Tất cả (<span id="total">24</span>)</button>
+                    <button id="btn-showing" class="link">Đang chiếu (<span id="nowShowing">8</span>)</button>
+                    <button id="btn-commingSoon" class="link">Sắp chiếu (<span id="commingSoon">5</span>)</button>
+                    <button id="btn-end" class="link">Đã chiếu (<span id="endStatus">11</span>)</button>
+                </div>
+
+            </div>
+
+            <div class="box-list">
+                <table class="table-list" cellpadding="10px">
+                    <thead>
+                        <tr>
+                            <th class="img-title">ẢNH BÌA</th>
+                            <th>TÊN PHIM</th>
+                            <th>THỂ LOẠI</th>
+                            <th>THỜI LƯỢNG</th>
+                            <th>NGÀY KHỞI CHIẾU</th>
+                            <th>TRẠNG THÁI</th>
+                            <th>THAO TÁC</th>
+                        </tr>    
+                    </thead>
+                    <tbody id="list-item">
+                        <!-- Danh sách -->
+                        <tr>
+                            <td><img class="img" src="/assets/images/film-1.jpg"></td>
+                            <td data-label="Tên phim">
+                                <h3 class="title">Dune:Part Two</h3>
+                                <p class="content">Hành tinh cát</p>
+                            </td>
+                            <td >
+                                <div class="button-item">
+                                    <button class="button">Hành động</button>
+                                    <button class="button">Viễn tưởng</button>
+                                </div>                           
+                            </td>
+                            <td data-label="Thời lượng" class="time">166 phút</td>
+                            <td data-label="Ngày chiếu" class="date">01/03/2024</td>
+                            <td data-label="Trạng thái" class="status-item">
+                                <div class="tar-status">
+                                    Đang chiếu
+                                </div>
+                            </td>
+                            <td>
+                                <img id="btn-update" class="btn-edit" src="/assets/icons/btnEdit.png">
+                                <img id="btn-delete" class="btn-delete" src="/assets/icons/btnDelete.png">
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="box-foot">
+                    <div class="foot-1">
+                        Hiển thị <span id="countFilm" class="countFilm">1</span>-<span id="totalFilm" class="totalPageFilm">5</span> trên <span id="totalAllFilm" class="totalAllFilm">24</span> phim
+                    </div>
+                    <div class="foot-page">
+                        <button class="btn-page" title="Trang trước">&lt;</button>
+                        <button class="btn-page">1</button>
+                        <button class="btn-page">2</button>
+                        <button class="btn-page">3</button>
+                        <span class="dots">...</span>
+                        <button class="btn-page">5</button>
+                        <button class="btn-page" title="Trang sau">&gt;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Theem Phim -->
+        <section id="container-add" class="container-addFilm">
+            <div class="box-addFilm">
+                <div class="modal-header">
+                    <span class="title">Thêm Phim Mới</span>
+                    <span id="close" class="close-modal" title="Close">X</span>
+                </div>
+                
+                <div class="modal-body">
+                    <div class="input-group">
+                        <label>Tên phim <span class="sticker">*</span></label>
+                        <input id="filmName" class="inputNameFilm" type="text" placeholder="Nhập tên phim...">
+                    </div>
+
+                    <div class="row-flex">
+                        <div class="input-group">
+                            <label>Thể loại <span class="sticker">*</span></label>
+                            <select class="choice-type" id="select-film">
+                                <option value="Kinh Dị, Bí Ẩn">Kinh Dị, Bí Ẩn</option>
+                                <option value="Hành Động, Viễn Tưởng">Hành Động,Viễn Tưởng</option>
+                                <option value="Tình Cảm, Tâm Lý">Tình Cảm, Tâm Lý</option>
+                                <option value="Hoạt Hình, Hài">Hoạt Hình, Hài</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Thời lượng (phút) <span class="sticker">*</span></label>
+                            <input id="filmTime" class="inputTime" type="text" placeholder="Ví dụ: 120">
+                        </div>
+                    </div>
+
+                    <div class="row-flex">
+                        <div class="input-group">
+                            <label>Ngày khởi chiếu <span class="sticker">*</span></label>
+                            <input id="date" type="date">
+                        </div>
+                        <div class="input-group">
+                            <label>Trạng thái</label>
+                            <select id="statusFilm">
+                                <option value="1">Đang chiếu</option>
+                                <option value="2" selected>Sắp chiếu</option>
+                                <option value="0">Đã chiếu</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Giá vé <span class="sticker">*</span></label>
+                        <input id="priceFilm" class="inputPrice" type="text" placeholder="Nhập giá vé...">
+                    </div>
+
+                    <div class="input-group">
+                        <label>URL Ảnh bìa</label>
+                        <div class="url-upload-group">
+                            <input id="urlFilm" class="link-poster" type="text" placeholder="https://example.com/poster.jpg">
+                            <button id="btn-upload" class="btn-upload">Tải Ảnh</button>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mô tả ngắn</label>
+                        <textarea id="content-film" class="inputContent-film" placeholder="Nhập tóm tắt nội dung phim..."></textarea>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button id="btn-cancel" class="btn-cancel">Hủy</button>
+                    <button id="btn-add-submit" class="btn-add">+ Thêm mới</button>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- Cap nhat Film -->
+        <section id="container-update" class="container-update">
+            <div class="box-update">
+                <div class="modal-header">
+                    <span class="title">Cập Nhật Thông Tin Phim</span>
+                    <span id="close-update" class="close-modal" title="Close">X</span>
+                </div>
+                <div class="modal-body">
+                    <div class="row-flex">
+                        <div class="input-group">
+                            <label>Tên phim</label>
+                            <input id="nameFilm" type="text">
+                        </div>
+                        <div class="input-group">
+                            <label>Thể loại</label>
+                            <select id="select-update-film" class="choice-type" >
+                                <option value="Kinh Dị, Bí Ẩn">Kinh Dị, Bí Ẩn</option>
+                                <option value="Hành Động, Viễn Tưởng">Hành Động, Viễn Tưởng</option>
+                                <option value="Hoạt Hình, Hài">Hoạt Hình, Hài</option>
+                                <option value="Tình Cảm, Tâm Lý">Tình Cảm, Tâm Lý</option>
+                                <option value="Khác">Khác</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row-flex">
+                        <div class="input-group">
+                            <label>Thời lượng (phút)</label>
+                            <input id="udtimeFilm" type="text">
+                        </div>
+                        <div class="input-group">
+                            <label>Ngày khởi chiếu</label>
+                            <input id="dateShow" type="date">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mô tả ngắn</label>
+                        <input id="descriptionUpdate" type="text">
+                    </div>
+
+                    <div class="input-group">
+                        <label>URL Ảnh bìa</label>
+                        <input id="urlUpdate" type="text">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Trạng thái</label>
+                        <select name="" id="statusUpdate">
+                            <option value="1">Đang chiếu</option>
+                            <option value="2">Sắp chiếu</option>
+                            <option value="0">Đã chiếu</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Giá vé</label>
+                        <input id="priceUpdate" type="text">
+                    </div>
+                </div> 
+                <div class="modal-footer">
+                    <button id="btn-cancel-update" class="btn-cancel">Hủy</button>
+                    <button id="btn-update" class="btn-add">💾 Cập nhật</button>
+                </div>
+            </div>
+                
+        </section>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

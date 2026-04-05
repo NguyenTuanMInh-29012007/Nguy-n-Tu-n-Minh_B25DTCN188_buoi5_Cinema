@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mua vé</title>
+    <link rel="stylesheet" href="/css/tickets.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container">
+        <section class="box-left">
+            <div class="header">
+                <img class="img-head" src="/assets/icons/Container.png">
+                <span class="title-1-left">Rikkei</span>
+                <span class="title-2-left">Cinema</span>
+            </div>
+            <div class="box-body">
+                <div class="body-list">
+                    <button id="btn-manager" class="btn-management-film">
+                        <img class="img-body" src="/assets/icons/Container.png">
+                        <span class="film-manager">Quản lý phim</span>
+                    </button>
+                    <button class="btn-management-tickets" id="btn-tickets">
+                        <img class="img-ticket" src="/assets/icons/book-ticketspage.png">
+                        <span class="ticket-manager">Quản lý vé</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="course-footer">
+                <div class="box-footer">
+                    <img title="Tài khoản cá nhân" class="img-course" src="/assets/images/Image+Border.png">
+                    <div class="content-foot">
+                        <h2 class="h2-course">Admin Quản lý</h2>
+                        <p class="p-content">NTMinh@rikkei.edu.vn</p>
+                    </div>
+                    <img id="log-out" title="Đăng xuất" class="icon-course" src="/assets/icons/icon-course.png">
+                </div>
+            </div>
+        </section>
+
+        <!-- BOX-RIGHT -->
+        <section class="container-right-tickets">
+            <div class="header">
+                <h2 class="h2-title">Quản lý vé đã đặt</h2>
+                <div class="title-search">
+                    <div class="box-search">
+                        <img class="icon-search" src="/assets/icons/icon-search.png">
+                        <input id="inputSearch" placeholder="Tìm kiếm mã vé, tên khách..." class="input-search" type="text">
+                    </div>
+                    <img class="chuong-icon" src="/assets/icons/chuông-icon.png">
+                </div>
+            </div>
+         
+            <div class="box-main">
+                <div class="main-head">
+                    <div class="tasbar-status">
+                        <div class="item-head">
+                            <p class="p">Tổng vé hôm nay</p>
+                            <h3 class="h3" id="totalTicket">152</h3>
+                            <p class="Revenue"><span class="status-revenue">+12</span> % với hôm qua</p>
+                        </div>
+                        <img class="img-revenue" src="/assets/icons/tasbar-renvenue-1.png">
+                    </div>
+                    <div class="tasbar-status">
+                        <div class="item-head">
+                            <p class="p">Doanh thu ngày</p>
+                            <h3 class="h3" id="totalPrice">12.5tr đ</h3>
+                            <p class="Revenue"><span class="status-revenue">+5</span> % so với mục tiêu</p>
+                        </div>
+                        <img class="img-revenue" src="/assets/icons/icon-revenue-2.png">
+                    </div>
+                    <div class="tasbar-status">
+                        <div class="item-head">
+                            <p class="p">Vé chờ xác nhận</p>
+                            <h3 class="h3" id="quantityTicketMiss">5</h3>
+                            <p class="Revenue-warning">
+                                <img class="icon-warning" src="/assets/icons/icon-warning.png">
+                                <span class="content-p">Cần xử lý ngay</span>
+                            </p>
+                        </div>
+                        <img class="img-revenue" src="/assets/icons/icon-revenue-3.png">
+                    </div>
+                </div>
+                
+                <button id="btnBookTicket" class="btn-bookTickets">+   Đặt vé</button>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>MÃ VÉ</th>
+                            <th>KHÁCH HÀNG</th>
+                            <th>PHIM</th>
+                            <th>SUẤT CHIẾU</th>
+                            <th>GHẾ</th>
+                            <th>TỔNG TIỀN</th>
+                            <th>TRẠNG THÁI</th>
+                            <th>THAO TÁC</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-list">
+                        <!-- Danh sach -->
+                        <tr>
+                            <td><span class="idTicket">#VE-1001</span></td>
+                            <td>
+                                <p class="name">Nguyễn Văn A</p>
+                                <p class="phone">0987.xxx.xxx</p>
+                            </td>
+                            <td><span class="title">Dune: Part Two</span></td>
+                            <td>
+                                <p class="time">10:00</p>
+                                <p class="date">15/10/2023</p>
+                            </td>
+                            <td>
+                                <button class="chair">F12,F13</button>
+                            </td>
+                            <td><span class="price">180.000đ</span></td>
+                            <td>
+                                <button class="status-paid">Đã Thanh Toán</button>
+                            </td>
+                            <td>
+                                <img id="btn-update" class="btn-edit" src="/assets/icons/btnEdit.png">
+                                <img id="btn-delete" class="btn-delete" src="/assets/icons/btnDelete.png">
+                            </td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="8">
+                                <div class="footer-container">
+                                    <div class="foot-left">
+                                        Đang xem <span class="quantityFilm">1</span> đến <span class="totalFilmPage">5</span> trong số <span class="totalAllFilm">152</span> kết quả
+                                    </div>
+
+                                    <div class="foot-right">
+                                        <button class="btn-page">&lt;</button>
+                                        <button class="btn-page">1</button>
+                                        <button class="btn-page">2</button>
+                                        <button class="btn-page">3</button>
+                                        <span>...</span>
+                                        <button class="btn-page">5</button>
+                                        <button class="btn-page">&gt;</button>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="/js/tickets.js"></script>
+</body>
+</html>

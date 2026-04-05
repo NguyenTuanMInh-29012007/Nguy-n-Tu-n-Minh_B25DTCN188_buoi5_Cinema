@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    background-color: #3A2728;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    padding: 22px 40px;
+    justify-content: space-between;
+}
+.head-left {
+    max-width: 212px;
+    display: flex;
+    gap: 8px;
+}
+
+.title-1 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 900;
+}
+.title-2 {
+    color: #e60a15;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.link {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+}
+
+.link a{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #cbd5e1;
+}
+
+.button{
+    background-color: #e70814;
+    padding: 9.5px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 8px;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+
+.main {
+    background: linear-gradient(180deg, rgb(35, 15, 17) 0%, rgba(35, 15, 17, 0.8) 100%);
+    min-height: 92vh;
+    display: flex;
+    justify-content: center;
+}
+.tbody {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 474px;
+}
+
+.box{
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    width: 100%;
+    max-width: 474px;
+    background: linear-gradient(180deg, rgb(35, 15, 17) 0%, rgba(35, 15, 17, 0.8) 100%);
+}
+
+
+.img{
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    max-width: 474px;
+}
+
+.h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+    max-width: 400px;
+    margin: auto;
+    padding: 0 36px 12px;
+    height: 120px;
+}
+
+.form {
+    max-width: 410px;
+    margin: auto;
+}
+label{
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+input{
+    background-color: #553a3b;
+    border-radius: 8px;
+    height: 48px;
+    outline: none;
+    border: none;
+    padding: 14px 17px;
+    margin-top:8px ;
+    width: 100%;
+    color: #ffffff;
+}
+
+.email{
+   
+}
+
+.box-email{
+    position: relative;
+    margin-bottom: 31px;
+}
+
+.box-password{
+    position: relative;
+}
+
+.icon{
+    position: absolute;
+    right: 14px;
+    top: 33%;
+}
+
+.icon-2{
+    position: absolute;
+    right: 14px;
+    top: 37%;
+    cursor: pointer;
+}
+
+.remember{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.o-check{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color:#cbd5e1 ;
+}
+
+.link-form{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #bb9b9c;
+}
+
+.checkbox{
+    width: auto;
+    cursor: pointer;
+}
+
+.btn-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    max-width: 410px;
+    position: relative;
+}
+.submit {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    border: none;
+    padding: 12px 0;
+    text-align: center;
+    width: 100%;
+    background-color: #e70814;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.icon-submit{
+    position: absolute;
+    right: 140px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+}
+
+.footer-form{
+    text-align: center;
+    margin: 22px 0 32px;
+}
+
+.foot{
+    color: #BB9B9C;
+    font-size: 14px;
+    font-weight: 400;
+
+}
+
+.register {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    color: #e70814;
+}
+
+
+.error-email {
+    color: red;
+    font-size: 13px;
+    display: none;
+}
+.error-email-2 {
+    color: red;
+    font-size: 13px;
+    display: none;
+}
+
+.error-pw1, .error-pw2{
+    color: red;
+    font-size: 13px;
+    display: none;
+}
+
+/* HIen thi thong bao */
+#toast-container{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    background-color: #1F2937; 
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    min-width: 300px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-left: 5px solid; 
+    animation: slideIn 0.5s ease forwards;
+}
+
+.toast-success { border-left-color: #10B981; } 
+.toast-error { border-left-color: #EF4444; }   
+
+.toast-content {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.toast-title {
+    font-weight: bold;
+    display: block;
+}
+
+.toast-msg {
+    font-size: 14px;
+    color: #9CA3AF;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
